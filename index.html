@@ -1,16 +1,179 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
 
-    
-  </body>
+<head>
+  <!-- TOUT CE QUI S'APPLIQUE A LA PAGE ENTIERE -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Nom de l'onglet sur le navigateur web -->
+  <title>Portfolio</title>
+
+  <!-- Polices Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- reset.css d'abord, puis style.css -->
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      Logo
+    </a>
+
+
+    <ul class="nav-links">
+      <li><a href="Mes compétences">Mes compétences</a></li>
+      <li><a href="Mes projets">Mes projets</a></li>
+      <li><a href="Mon parcours">Mon parcours</a></li>
+    </ul>
+  </nav>
+  <header id="hero">
+    <h1>Je donne <em>vie</em> <br>à vos idées </h1>
+    <p>Je travail avec vous pour construire vos projet numériques</p>
+  </header>
+
+  <main>
+    <section id="competences" class="competences">
+      <div class="competence-card">
+        <h3>UI/UX design</h3>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vitae fugit officiis voluptatum, unde nobis, at
+          ratione sed eligendi, similique itaque ab? Corporis quibusdam cupiditate illum deserunt? Iusto ullam esse
+          praesentium.</p>
+        <div class="tags">
+          <span class="tag">UI/UX design</span>
+          <span class="tag">Identité graphique</span>
+          <span class="tag">prototypage</span>
+          <span class="tag">design interactif</span>
+        </div>
+      </div>
+
+      <div class="competence-card">
+        <h3>Intégrateur front end</h3>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vitae fugit officiis voluptatum, unde nobis, at
+          ratione sed eligendi, similique itaque ab? Corporis quibusdam cupiditate illum deserunt? Iusto ullam esse
+          praesentium.</p>
+        <div class="tags">
+          <span class="tag">Javascript</span>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">Python</span>
+          <span class="tag">Ruby</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="projets">
+      <h2>Mes projets</h2>
+      <article class="projet-card">
+        <div class="projet-content">
+          <div class="projet-top">
+            <h3>Projet 1</h3>
+            <div class="tags">
+              <span class="tag">Web design</span>
+              <span class="tag">Development</span>
+            </div>
+          </div>
+          <div class="projet-bottom">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus iste reiciendis laborum repellat
+              architecto, quo, officia deserunt, debitis ex eaque ut vel quasi? Ratione earum, excepturi iste
+              perferendis illum optio.</p>
+            <a href="#" class="btn-projet">VOIR LE PROJET</a>
+          </div>
+        </div>
+        <div class="projet-image">
+          <img src="assets/project-img.jpeg" alt="">
+
+        </div>
+      </article>
+
+      <article class="projet-card" reverse>
+         <div class="projet-image">
+          <img src="assets/project-img.jpeg" alt="">
+
+        </div>
+        <div class="projet-content">
+          <div class="projet-top">
+            <h3>Projet 2</h3>
+            <div class="tags">
+              <span class="tag">Web design</span>
+              <span class="tag">Development</span>
+            </div>
+          </div>
+          <div class="projet-bottom">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus iste reiciendis laborum repellat
+              architecto, quo, officia deserunt, debitis ex eaque ut vel quasi? Ratione earum, excepturi iste
+              perferendis illum optio.</p>
+            <a href="#" class="btn-projet">VOIR LE PROJET</a>
+          </div>
+        </div>
+       
+      </article>
+
+      <article class="projet-card">
+        <div class="projet-content">
+          <div class="projet-top">
+            <h3>Projet 3</h3>
+            <div class="tags">
+              <span class="tag">Web design</span>
+              <span class="tag">Development</span>
+            </div>
+          </div>
+          <div class="projet-bottom">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus iste reiciendis laborum repellat
+              architecto, quo, officia deserunt, debitis ex eaque ut vel quasi? Ratione earum, excepturi iste
+              perferendis illum optio.</p>
+            <a href="#" class="btn-projet">VOIR LE PROJET</a>
+          </div>
+        </div>
+        <div class="projet-image">
+          <img src="assets/project-img.jpeg" alt="">
+
+        </div>
+      </article>
+    </section>
+    </section>
+
+    <section id="parcours" class="parcours">
+      <h2>Mon parcours</h2>
+      <ul class="parcours-liste">
+        <li class="parcours-item">
+          <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+          <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+        </li>
+                <li class="parcours-item">
+          <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+          <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+        </li>
+                <li class="parcours-item">
+          <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+          <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+        </li>
+                <li class="parcours-item">
+          <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+          <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="navbar">
+      <a href="index.html" class="logo">
+      Logo
+    </a>
+
+
+    <ul class="nav-links">
+      <li><a href="Mes compétences">Mes compétences</a></li>
+      <li><a href="Mes projets">Mes projets</a></li>
+      <li><a href="Mon parcours">Mon parcours</a></li>
+    </ul>
+    </footer>
+  </main>
+</body>
 </html>
